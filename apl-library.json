@@ -3,7 +3,7 @@
  "package": "swanlab",
  "version": "1.0.0",
  "title": "مكتبة swanlab للغة APL",
- "description": "مكتبة swanlab للغة APL. كلمات عربية للغة APL تلف حزمة swanlab.",
+ "description": "تتبّع تجارب تدریب الذكاء الاصطناعي بأسماء عربية: الجلسات والرسوم.",
  "entry": "swanlab_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
